@@ -83,3 +83,9 @@
 编写过程中使用了多个 AI 模型辅助起草、推导、校读和排版。本仓库提供阅读版 PDF，未附完整的实验环境、数据集和训练检查点。书中的构造算例用于说明推导或展示反例。引用数值时，请区分给定参数下的计算结果、实际运行记录和仍待执行的实验方案。涉及模型版本、硬件配置和论文结论时，可按各册参考文献回查原始资料。
 
 如发现公式、数据、引文或排版问题，欢迎在 [Issues](https://github.com/StandingWave0807/Above-the-Gradient/issues) 提交勘误。请注明册次、章节、所用文件和页码，附上相关原文或截图。若涉及计算结果，提供输入数值与出现分歧的步骤，有助于复核。
+
+## 许可
+
+[![CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
+
+本书采用[知识共享 署名-非商业性使用-相同方式共享 4.0 国际许可协议](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)授权，全文见 [LICENSE](LICENSE)。可自由复制、分发和改编，须署名、不得商用，改编作品须以同一协议发布。商业使用请联系作者另行授权。
